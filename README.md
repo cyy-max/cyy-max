@@ -6,7 +6,6 @@
 
 | 中文名称 | 说明 | 仓库链接 |
 | --- | --- | --- |
-| 99灯车载氛围灯固件 | ESP32-C3 WS2812 99灯，支持 BLE / USB / OTA | [ambient-c3](https://github.com/cyy-max/ambient-c3) |
 | 多规格氛围灯灯带固件 | ESP32-C3 WS2812 灯带，30/60/72/92/144 颗多规格 | [ambient-ws2812-c3](https://github.com/cyy-max/ambient-ws2812-c3) |
 | 圆屏氛围灯测试固件 | GC9A01 圆屏四功能测试固件 | [ambient-round-test](https://github.com/cyy-max/ambient-round-test) |
 | 氛围灯测试App | Android BLE 测试 App（转向/方向盘） | [ambient-tester-app](https://github.com/cyy-max/ambient-tester-app) |
